@@ -1,0 +1,21 @@
+.DS_Store
+.idea/
+.vscode/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+
+# Financial and identity-bearing source documents stay outside Git.
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.csv
+*.png
+*.jpg
+*.jpeg
+receipts/
+documents/
