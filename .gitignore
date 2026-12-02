@@ -19,3 +19,7 @@ __pycache__/
 *.jpeg
 receipts/
 documents/
+
+# Local PeopleSoft configuration and retired workflow.
+plugin-build/nyu-reimbursement/skills/bagel-order/local-defaults.md
+plugin-build/nyu-reimbursement/archive/

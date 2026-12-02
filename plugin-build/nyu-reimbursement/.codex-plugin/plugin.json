@@ -1,0 +1,38 @@
+{
+  "name": "nyu-reimbursement",
+  "version": "0.1.0+codex.20261202.approvals",
+  "description": "Count weekly Slack bagel requests, prepare Utopia pickup orders, and handle Xiaohan Wang's recurring NYU reimbursement.",
+  "author": {
+    "name": "Xiaohan Wang"
+  },
+  "keywords": [
+    "nyu",
+    "reimbursement",
+    "peoplesoft",
+    "expenses",
+    "slack",
+    "bagels",
+    "utopia",
+    "ordering"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "NYU Reimbursement",
+    "shortDescription": "Order weekly bagels and prepare the reimbursement.",
+    "longDescription": "Counts the Boeke lab's weekly requests from Slack, prepares Utopia Bagels LIC pickup orders, and prepares and submits the associated PeopleSoft reimbursements with confirmations when required.",
+    "developerName": "Xiaohan Wang",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Count this week's bagel requests from Slack and prepare the Utopia order.",
+      "Review the Utopia cart and ask me on my phone before placing it.",
+      "Prepare this week's NYU reimbursement from my receipt.",
+      "Validate my NYU reimbursement draft.",
+      "Show the fixed defaults for my reimbursement."
+    ],
+    "brandColor": "#57068C"
+  }
+}
